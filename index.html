@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>sinh bảng cửu chương</title>
+</head>
+<body>
+
+<h2>Bảng cửu chương</h2>
+
+
+</table>
+
+<script>
+  let bang, x, y;
+  bang = '<table border="5" width="300" cellspacing="0" cellpadding="15">';
+
+  for (x=1; x<=10; x++) {
+    bang = bang + "<tr>";
+    for (y=1; y<=10; y++) {
+      bang = bang + "<td>" + x + "*" + y + "=" + x*y + "</td>";
+    }
+    bang = bang + "</tr>";
+  }
+
+  document.write(bang);
+</script>
+
+</body>
+</html>
